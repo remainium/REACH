@@ -45,6 +45,9 @@ assembly (check wrist assembly S3 after reading this before starting assembly)
 - then slowly with the belt in between, attach the large upper shell to the previously assembly bottom plate in such a way that the second stage belt is strapped on and the second stage pulley slides into the second upper smaller ball bearing
 - bolt these two pieces together with bolts and nuts
 - then bolt on the two side plates if everything is correctly placed (they are for maintaience, ease of printing and cooling)
+
+<img width="1920" height="1080" alt="Screenshot (18)" src="https://github.com/user-attachments/assets/d774b392-ca20-4df0-8039-62827721a413" />
+
   
 
   do this twice to get both the actuators
@@ -80,6 +83,9 @@ assembly
 - make sure the bolts on the pannels have their heads inside so you can screw the nuts on
 - then bolt on the two side plates if everything is correctly placed (they are for maintaience, ease of printing and cooling)
 
+<img width="1920" height="1080" alt="Screenshot (19)" src="https://github.com/user-attachments/assets/0fbb0de9-dd63-4b02-9fe6-ce98156896b6" />
+
+
 
 # Wrist assembly
 
@@ -109,4 +115,10 @@ S4 - connect the bottom of the U shaped bracket to the second actuator
 S5 - connect the last actuator to the u shaped sides with nuts and bolts, (you will have to open a side pannel for this)
 
 and the robot arm should be assembled.
+
+# Electronics and wiring
+
+reach takes in power from a LRS-350N2-24 module directly from a socket and converts it to 24v which goes to the three foc controllers and goes through a step down buck converter and then powers the esp32. the foc connect to the spi based encoders (AS5047P), the foc also powers them. all of the foc connect via CAN bus to the esp32.
+
+<img width="3600" height="2750" alt="ae5c4ff5-50a7-4eb4-a4b0-ec912fa57cd0" src="https://github.com/user-attachments/assets/cca7aebf-2334-4ed9-afbd-3447ede14a30" />
 
