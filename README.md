@@ -141,3 +141,9 @@ reach takes in power from a LRS-350N2-24 module directly from a socket and conve
 | | **Total** | | | | **28,100** | **300.34** | |
 
 Prices are per piece as listed. Converted at ₹93.56 = US$1 (close on 1 January 2027). The total excludes shipping, pulleys, wiring and other extras.
+
+
+# Why
+this robot is part of a larger robot arm and my pursuit of robotics and mechanical engineering
+it had always been my dream to one day have a 3d printer and motors and FOCs and its a dream come true now that i have them and i am able to actually do something with it
+i hope anyone building this also feels the love i have of engineering and finds joy in doing so regardless of hardships.
