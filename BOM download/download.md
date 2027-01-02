@@ -1,0 +1,2 @@
+- [Download the BOM (Excel)](motor_project_bom.xlsx?raw=true)
+- [View the BOM (CSV)](motor_project_bom.csv)
